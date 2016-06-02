@@ -2,9 +2,11 @@
 
 - Integrar ruta de WebApp dentro de express
 - Integrar esqueleto con React de WebApp
-
+  Issue: https://github.com/iTermin/server/issues/40
+  PullRequest: https://github.com/iTermin/server/pull/41
 
 * Referencias 
+
 - React Tutorial: https://facebook.github.io/react/docs/tutorial.html
 - Webpack: http://webpack.github.io/docs/tutorials/getting-started/
 - Bower: http://bower.io/
