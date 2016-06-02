@@ -5,6 +5,9 @@
 
 
 * Referencias 
+- React Tutorial: https://facebook.github.io/react/docs/tutorial.html
+- Webpack: http://webpack.github.io/docs/tutorials/getting-started/
+- Bower: http://bower.io/
 
 * Acuerdos
 
