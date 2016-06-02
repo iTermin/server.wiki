@@ -13,5 +13,5 @@
 
 * Acuerdos
 
-- Ejemplo de react con lista de meetings (fachinacg)
+- Ejemplo de react con lista de meetings (fachinacg) https://github.com/iTermin/server/issues/42
 - Integración de Webpack en el proyecto (fachinacg)
